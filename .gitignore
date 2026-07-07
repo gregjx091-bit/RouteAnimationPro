@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+cache/*
+!cache/.gitkeep
+
+output/*
+!output/.gitkeep
+
+.vscode/
+.idea/
+
+*.mp4

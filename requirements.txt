@@ -1,0 +1,11 @@
+numpy>=2.0
+opencv-python>=4.10
+Pillow>=11.0
+requests>=2.32
+pyproj>=3.7
+mercantile>=1.2
+contextily>=1.6
+xyzservices>=2024.9
+geopandas>=1.0
+shapely>=2.0
+matplotlib>=3.9
