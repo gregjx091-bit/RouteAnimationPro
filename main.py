@@ -1,5 +1,6 @@
 from config import WAYPOINTS
 from src.route import RouteEngine
+from src.projection import project
 
 
 def main():
@@ -11,11 +12,22 @@ def main():
     route = engine.build_route(WAYPOINTS)
 
     print()
-    print(f"Total GPS points : {len(route)}")
 
-    bounds = engine.get_bounds(route)
+    print(f"GPS Points : {len(route)}")
 
-    print(f"Bounds : {bounds}")
+    print()
+
+    print("First projected points:")
+
+    for lon, lat in route[:5]:
+
+        x, y = project(lon, lat)
+
+        print(
+            f"{lon:.6f}, {lat:.6f}"
+            "  ->  "
+            f"{x:.2f}, {y:.2f}"
+        )
 
 
 if __name__ == "__main__":
